@@ -10,9 +10,9 @@ Written by the drills workflow; the badge in the README reads badge.json.
 | s1-site-loss | warm-standby | 15 | 15 | PASS | 2026-12-03 00:42 | rpo: median 460ms, max 890ms, target 5s, met 15/15<br>rto: median 48s, max 53s, target 2m0s, met 15/15 |
 | s2-drop-table | — | 14 | 14 | PASS | 2026-12-04 03:21 | rpo: median 600ms, max 850ms, target 5s, met 14/14<br>rto: median 1m12s, max 1m22s, target 15m0s, met 14/14 |
 | s3-bad-migration | — | 16 | 16 | PASS | 2026-12-05 10:53 | rpo: median 32s, max 33s, target 1m0s, met 16/16<br>rto: median 1m20s, max 1m26s, target 15m0s, met 16/16 |
-| s4-ransomware | — | 15 | 14 | PASS | 2026-11-30 11:45 | rpo: median 17s, max 27s, target 1m0s, met 14/14<br>rto: median 1m23s, max 1m37s, target 30m0s, met 14/14 |
+| s4-ransomware | — | 16 | 15 | PASS | 2026-12-06 10:33 | rpo: median 17s, max 27s, target 1m0s, met 15/15<br>rto: median 1m23s, max 1m37s, target 30m0s, met 15/15 |
 | s5-secret-loss | — | 14 | 14 | PASS | 2026-12-01 19:30 | rpo: median 16s, max 23s, target 1m0s, met 14/14<br>rto: median 2m22s, max 2m29s, target 20m0s, met 14/14 |
-| s6-restore-test | — | 60 | 60 | PASS | 2026-12-05 10:52 | recovery_time: median 46s, max 1m4s, target 15m0s, met 60/60 |
+| s6-restore-test | — | 61 | 61 | PASS | 2026-12-06 10:32 | recovery_time: median 46s, max 1m4s, target 15m0s, met 61/61 |
 | s7-failback | pilot-light | 28 | 26 | PASS | 2026-12-01 19:34 | downtime: median 2.5s, max 5s, target 15m0s, met 26/26<br>rpo: median 0s, max 0s, target 1m0s, met 26/26 |
 | s7-failback | warm-standby | 15 | 15 | PASS | 2026-12-03 00:44 | downtime: median 3s, max 6s, target 2m0s, met 15/15<br>rpo: median 0s, max 0s, target 5s, met 15/15 |
 

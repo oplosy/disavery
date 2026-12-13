@@ -6,19 +6,19 @@ Written by the drills workflow; the badge in the README reads badge.json.
 
 | Scenario | Tier | Runs | Passed | Last result | Last run (UTC) | Measures |
 |---|---|---|---|---|---|---|
-| s1-site-loss | pilot-light | 15 | 14 | PASS | 2026-12-08 13:22 | rpo: median 11s, max 24s, target 1m0s, met 14/14<br>rto: median 2m19s, max 2m26s, target 15m0s, met 14/14 |
-| s1-site-loss | warm-standby | 17 | 17 | PASS | 2026-12-09 15:04 | rpo: median 460ms, max 890ms, target 5s, met 17/17<br>rto: median 49s, max 53s, target 2m0s, met 17/17 |
-| s2-drop-table | — | 16 | 16 | PASS | 2026-12-10 17:00 | rpo: median 600ms, max 890ms, target 5s, met 16/16<br>rto: median 1m12s, max 1m22s, target 15m0s, met 16/16 |
-| s3-bad-migration | — | 18 | 18 | PASS | 2026-12-11 18:21 | rpo: median 32s, max 33s, target 1m0s, met 18/18<br>rto: median 1m20s, max 1m26s, target 15m0s, met 18/18 |
-| s4-ransomware | — | 18 | 17 | PASS | 2026-12-12 17:03 | rpo: median 17s, max 27s, target 1m0s, met 17/17<br>rto: median 1m29s, max 1m37s, target 30m0s, met 17/17 |
-| s5-secret-loss | — | 17 | 17 | PASS | 2026-12-13 16:08 | rpo: median 16s, max 23s, target 1m0s, met 17/17<br>rto: median 2m18s, max 2m29s, target 20m0s, met 17/17 |
-| s6-restore-test | — | 69 | 69 | PASS | 2026-12-13 16:07 | recovery_time: median 46s, max 1m4s, target 15m0s, met 69/69 |
-| s7-failback | pilot-light | 33 | 31 | PASS | 2026-12-13 16:11 | downtime: median 2.5s, max 5s, target 15m0s, met 31/31<br>rpo: median 0s, max 0s, target 1m0s, met 31/31 |
-| s7-failback | warm-standby | 17 | 17 | PASS | 2026-12-09 15:06 | downtime: median 3.5s, max 6s, target 2m0s, met 17/17<br>rpo: median 0s, max 0s, target 5s, met 17/17 |
+| s1-site-loss | pilot-light | 16 | 15 | PASS | 2026-12-13 19:26 | rpo: median 11s, max 24s, target 1m0s, met 15/15<br>rto: median 2m19s, max 2m26s, target 15m0s, met 15/15 |
+| s1-site-loss | warm-standby | 18 | 18 | PASS | 2026-12-13 19:35 | rpo: median 520ms, max 890ms, target 5s, met 18/18<br>rto: median 49s, max 53s, target 2m0s, met 18/18 |
+| s2-drop-table | — | 17 | 17 | PASS | 2026-12-13 19:13 | rpo: median 600ms, max 890ms, target 5s, met 17/17<br>rto: median 1m12s, max 1m22s, target 15m0s, met 17/17 |
+| s3-bad-migration | — | 19 | 19 | PASS | 2026-12-13 19:14 | rpo: median 32s, max 33s, target 1m0s, met 19/19<br>rto: median 1m20s, max 1m28s, target 15m0s, met 19/19 |
+| s4-ransomware | — | 19 | 18 | PASS | 2026-12-13 19:17 | rpo: median 19s, max 27s, target 1m0s, met 18/18<br>rto: median 1m30s, max 1m37s, target 30m0s, met 18/18 |
+| s5-secret-loss | — | 18 | 18 | PASS | 2026-12-13 19:19 | rpo: median 16s, max 23s, target 1m0s, met 18/18<br>rto: median 2m22s, max 2m29s, target 20m0s, met 18/18 |
+| s6-restore-test | — | 70 | 70 | PASS | 2026-12-13 19:12 | recovery_time: median 46s, max 1m4s, target 15m0s, met 70/70 |
+| s7-failback | pilot-light | 35 | 33 | PASS | 2026-12-13 19:29 | downtime: median 2.5s, max 5.5s, target 15m0s, met 33/33<br>rpo: median 0s, max 0s, target 1m0s, met 33/33 |
+| s7-failback | warm-standby | 18 | 18 | PASS | 2026-12-13 19:37 | downtime: median 3.5s, max 6s, target 2m0s, met 18/18<br>rpo: median 0s, max 0s, target 5s, met 18/18 |
 
 ## DR tiers (site loss, S1)
 
 | Tier | Target RPO | Actual RPO, median | Target RTO | Actual RTO, median | Runs passed | Always-on DR nodes | Est. monthly cost |
 |---|---|---|---|---|---|---|---|
-| pilot-light | 1m0s | 11s (max 24s) | 15m0s | 2m19s (max 2m26s) | 14/15 | 0 | $0 |
-| warm-standby | 5s | 460ms (max 890ms) | 2m0s | 49s (max 53s) | 17/17 | 3 | $72 |
+| pilot-light | 1m0s | 11s (max 24s) | 15m0s | 2m19s (max 2m26s) | 15/16 | 0 | $0 |
+| warm-standby | 5s | 520ms (max 890ms) | 2m0s | 49s (max 53s) | 18/18 | 3 | $72 |
